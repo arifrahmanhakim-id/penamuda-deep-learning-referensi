@@ -1,0 +1,2 @@
+mesin kecil  f = 0.731059   df/dw = 0.589836   df/db = 0.098306
+PyTorch      f = 0.731059   df/dw = 0.589836   df/db = 0.098306

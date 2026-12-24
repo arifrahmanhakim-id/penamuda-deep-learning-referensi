@@ -1,0 +1,5 @@
+strategi         klik   bagian spanduk terbaik   klik yang hilang
+acak            349.8                    0.200              250.1
+serakah         261.8                    0.115              338.2
+epsilon 0,1     525.5                    0.727               73.9
+Thompson        558.2                    0.853               41.1

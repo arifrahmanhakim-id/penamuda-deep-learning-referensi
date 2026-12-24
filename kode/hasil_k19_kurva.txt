@@ -1,0 +1,9 @@
+rumus dari lima titik pertama   galat = 0.859 x n^(-0.210)
+contoh   galat terukur   galat menurut rumus
+   100           0.336                 0.327
+   200           0.282                 0.283
+   400           0.235                 0.244
+   800           0.205                 0.211
+  1600           0.190                 0.183
+  6400           0.164                 0.137   (diramalkan)
+menambah dari 1.600 ke 6.400 contoh menurunkan galat 0.026

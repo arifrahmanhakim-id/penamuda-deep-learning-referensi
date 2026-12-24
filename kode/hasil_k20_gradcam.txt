@@ -1,0 +1,10 @@
+dilatih dengan foto bertanda
+   akurasi bila mantel uji bertanda   1.000
+   akurasi bila tidak ada tanda       0.489
+   akurasi bila sweter yang bertanda  0.002
+   bagian perhatian di sudut          0.658
+dilatih dengan foto bersih
+   akurasi bila mantel uji bertanda   0.904
+   akurasi bila tidak ada tanda       0.902
+   akurasi bila sweter yang bertanda  0.902
+   bagian perhatian di sudut          0.148

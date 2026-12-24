@@ -1,0 +1,11 @@
+latih (12000, 1, 28, 28)  uji (3000, 1, 28, 28)  rata-rata 0.2861  simpangan 0.3538
+0 kaus         latih  1122   uji  302
+1 celana       latih  1220   uji  308
+2 sweter       latih  1201   uji  310
+3 gaun         latih  1212   uji  298
+4 mantel       latih  1181   uji  324
+5 sandal       latih  1204   uji  285
+6 kemeja       latih  1244   uji  298
+7 sepatu kets  latih  1192   uji  293
+8 tas          latih  1195   uji  297
+9 bot          latih  1229   uji  285

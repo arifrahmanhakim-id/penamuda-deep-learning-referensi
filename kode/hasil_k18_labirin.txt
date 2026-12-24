@@ -1,0 +1,8 @@
+penjelajahan 0.01   berhasil 0.900
+penjelajahan 0.10   berhasil 0.901
+penjelajahan 0.30   berhasil 0.888
+arah yang dipilih
+  v < v ^
+  v L v L
+  > > v L
+  L > > T

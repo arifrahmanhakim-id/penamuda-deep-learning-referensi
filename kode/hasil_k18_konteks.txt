@@ -1,0 +1,5 @@
+cara                     klik   tawaran terbaik dipilih
+acak                    674.8                     0.333
+Thompson tanpa ciri     685.5                     0.345
+LinUCB dengan ciri     1332.3                     0.903
+peluang klik pengunjung (umur 1, waktu 0) [0.269 0.018 0.119]

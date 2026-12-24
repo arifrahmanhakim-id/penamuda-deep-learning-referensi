@@ -1,0 +1,8 @@
+berapa hari batas pengembalian barang
+  skor 0.602  dokumen 1
+apakah garansi berlaku bila rusak karena air
+  skor 0.590  dokumen 3
+berapa gaji pegawai toko
+  skor 0.261  dokumen 4
+siapa nama direktur
+  skor 0.000  di bawah batas 0,25, jawab tidak tahu

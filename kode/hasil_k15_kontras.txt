@@ -1,0 +1,9 @@
+langkah   0   rugi kontras 5.543
+langkah 100   rugi kontras 4.275
+langkah 200   rugi kontras 3.391
+langkah 300   rugi kontras 3.378
+langkah 400   rugi kontras 3.162
+label per golongan         piksel      ciri acak   ciri kontras
+                 2          0.560          0.467          0.524
+                10          0.705          0.632          0.693
+                50          0.777          0.692          0.758

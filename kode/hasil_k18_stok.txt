@@ -1,0 +1,7 @@
+pesanan terbaik untuk stok 0 sampai 9: [11, 10, 9, 8, 7, 0, 0, 0, 0, 0]
+kebijakan terbaik         laba per hari 18.48
+pesan 4 setiap hari       laba per hari 13.69
+isi sampai 10 bila < 5    laba per hari 18.35
+Q-learning   1000 hari   laba per hari 13.57 ± 0.21
+Q-learning  10000 hari   laba per hari 16.88 ± 0.53
+Q-learning 100000 hari   laba per hari 18.23 ± 0.13

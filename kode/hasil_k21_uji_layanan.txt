@@ -1,0 +1,9 @@
+foto 0   sebenarnya baik   tindakan baik             yakin 0.975
+foto 1   sebenarnya cacat  tindakan periksa petugas  yakin 0.779
+foto 2   sebenarnya baik   tindakan baik             yakin 0.994
+tanpa foto     400 {'galat': 'kolom foto kosong'}
+bukan gambar   400 {'galat': 'berkas bukan gambar'}
+200 foto berikutnya {'baik': 70, 'cacat': 81, 'periksa petugas': 49}
+antrean berisi 50 foto, keyakinan terendah 0.501
+putusan petugas {'pesan': 'tersimpan'}  sisa antrean 49
+rata-rata di bawah 50 milidetik per foto: True

@@ -1,0 +1,4 @@
+['sekarang', 'bisa', 'berlari', 'cepat'] dapat
+['sekarang', 'bisa', 'membaca', 'cepat'] dapat
+LSTM searah    akurasi uji 0.435
+LSTM dua arah  akurasi uji 1.000

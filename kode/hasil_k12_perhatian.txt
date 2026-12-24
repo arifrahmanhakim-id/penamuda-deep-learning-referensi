@@ -1,0 +1,21 @@
+skor yang diskalakan
+   0.7071  0.0000  0.7071
+   0.0000  0.7071  0.7071
+   0.7071  0.7071  1.4142
+bobot perhatian
+   0.4011  0.1978  0.4011
+   0.1978  0.4011  0.4011
+   0.2483  0.2483  0.5035
+keluaran
+   0.8022  0.5989
+   0.5989  0.8022
+   0.7517  0.7517
+selisih dengan PyTorch 5.960464477539063e-08
+bobot dengan topeng sebab-akibat
+   1.0000  0.0000  0.0000
+   0.3302  0.6698  0.0000
+   0.2483  0.2483  0.5035
+urutan ditukar, keluaran ikut tertukar saja: True
+d =    4  simpangan   1.99   terbesar tanpa skala 0.529   dengan skala 0.344
+d =   64  simpangan   8.06   terbesar tanpa skala 0.877   dengan skala 0.361
+d = 1024  simpangan  32.10   terbesar tanpa skala 0.970   dengan skala 0.365

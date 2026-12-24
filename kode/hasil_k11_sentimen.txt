@@ -1,0 +1,9 @@
+kamus 29 kata, ulasan uji 321, contoh [0, 0, 0, 0, 3, 24, 26, 21]
+kantong kata          0.517
+rata-rata embedding   0.549 ± 0.005
+LSTM                  1.000 ± 0.000
+  barang tidak bagus             peluang positif 0.000
+  barang tidak jelek             peluang positif 0.999
+  kemasan rapi dan tidak rusak   peluang positif 0.999
+  tetangga bagus: awet, warna, cepat
+  tetangga jelek: kotor, mengecewakan, pengiriman

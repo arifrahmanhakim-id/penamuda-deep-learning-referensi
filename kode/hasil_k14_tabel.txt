@@ -1,0 +1,3 @@
+regresi logistik         ROC-AUC 0.797 ± 0.016
+pohon bertahap           ROC-AUC 0.792 ± 0.014
+jaringan dan embedding   ROC-AUC 0.788 ± 0.011

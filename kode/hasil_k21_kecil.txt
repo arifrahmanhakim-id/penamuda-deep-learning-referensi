@@ -1,0 +1,9 @@
+skala 0.0100   bilangan bulat [-62, 10, 35, 127]   kembali [-0.62, 0.1, 0.35, 1.27]
+model besar                akurasi 0.850   berkas    2618 KB
+kuantisasi 8 bit           akurasi 0.849   berkas     661 KB
+dipangkas 0.50             akurasi 0.848   setelah dilatih lagi 0.858
+dipangkas 0.80             akurasi 0.763   setelah dilatih lagi 0.859
+dipangkas 0.90             akurasi 0.536   setelah dilatih lagi 0.860
+dipangkas 0.95             akurasi 0.315   setelah dilatih lagi 0.852
+model kecil dari awal      akurasi 0.814 ± 0.006   berkas 53 KB
+model kecil hasil suling   akurasi 0.807 ± 0.012   berkas 53 KB

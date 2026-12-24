@@ -1,0 +1,5 @@
+parameter 52513  citra latih 4836
+langkah  500   rugi 0.1324
+langkah 1000   rugi 0.0820
+langkah 1500   rugi 0.0756
+langkah 2000   rugi 0.0708

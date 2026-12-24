@@ -1,0 +1,7 @@
+laju    aktivasi     neuron mati   akurasi uji
+0.01    ReLU               0.086         0.939
+0.01    Leaky ReLU         0.083         0.940
+0.1     ReLU               0.057         0.967
+0.1     Leaky ReLU         0.031         0.975
+1.0     ReLU               0.974         0.098
+1.0     Leaky ReLU         0.000         0.087

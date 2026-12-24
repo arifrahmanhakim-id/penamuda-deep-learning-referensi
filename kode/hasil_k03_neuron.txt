@@ -1,0 +1,5 @@
+satu neuron    z = [1.1, -1.2, 2.2]   a = [0.7503, 0.2315, 0.9002]
+lapisan 1      z = [1.4, -0.4]   h = [1.4, 0.0]
+keluaran       z = 1.8000   a = 0.8581
+nn.Sequential  [0.8581, 0.2689, 0.2689]
+parameter      9

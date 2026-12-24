@@ -1,0 +1,11 @@
+model dua kata   rugi uji 1.365   perpleksitas  3.91   puas/kecewa 0.506
+langkah    0     rugi uji 3.909   perpleksitas 49.85   puas/kecewa 0.506
+langkah  200     rugi uji 1.274   perpleksitas  3.58   puas/kecewa 1.000
+langkah  400     rugi uji 1.267   perpleksitas  3.55   puas/kecewa 1.000
+langkah  600     rugi uji 1.256   perpleksitas  3.51   puas/kecewa 1.000
+parameter 60418
+  warna sangat tidak palsu jadi puas
+  warna sangat tidak palsu jadi puas
+  kualitas cukup rusak jadi kecewa
+  warna tidak rusak jadi puas
+  pelayanan tidak awet jadi kecewa

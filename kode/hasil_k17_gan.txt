@@ -1,0 +1,15 @@
+giliran pembuat 1 kali
+benih  langkah   dekat gugus   gugus terwakili   rugi pemeriksa   rugi pembuat
+    0      500         0.132                 7            1.236          0.793
+    0     2000         0.641                 8            1.090          1.001
+    0     4000         0.801                 8            1.215          1.085
+    1      500         0.145                 7            1.270          0.754
+    1     2000         0.554                 8            1.139          1.159
+    1     4000         0.768                 8            1.157          1.083
+    2      500         0.127                 6            1.312          0.770
+    2     2000         0.564                 8            1.053          0.950
+    2     4000         0.737                 8            1.140          1.226
+giliran pembuat 10 kali, setelah 500 langkah
+    0   dekat gugus 0.486   gugus terwakili 1
+    1   dekat gugus 0.000   gugus terwakili 0
+    2   dekat gugus 0.000   gugus terwakili 0

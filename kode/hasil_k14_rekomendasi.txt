@@ -1,0 +1,6 @@
+acak                       HR@10 0.095   NDCG@10 0.042
+terlaris                   HR@10 0.193   NDCG@10 0.087
+isi produk (tema)          HR@10 0.477   NDCG@10 0.429
+kemiripan antarproduk      HR@10 0.360   NDCG@10 0.205
+faktorisasi matriks        HR@10 0.409   NDCG@10 0.207
+jaringan saraf             HR@10 0.347   NDCG@10 0.174

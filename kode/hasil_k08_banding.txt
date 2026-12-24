@@ -1,0 +1,5 @@
+lebar 16   rata-rata 0.9602   simpangan 0.0069   rentang 0.9500 sampai 0.9722
+lebar 64   rata-rata 0.9717   simpangan 0.0041   rentang 0.9667 sampai 0.9778
+selisih antarbenih 0.0115, selang 95% 0.0055 sampai 0.0174
+benih 0 saja: 0.9667 dan 0.9685, bootstrap 95% -0.0093 sampai 0.0130
+hanya lebar 16 benar 4, hanya lebar 64 benar 5

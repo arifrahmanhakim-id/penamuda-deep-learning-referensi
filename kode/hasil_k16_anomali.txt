@@ -1,0 +1,12 @@
+citra normal untuk latihan 3625, batas galat 0.0390
+ROC-AUC autoencoder 0.975   hutan isolasi 0.994
+  kaus         galat rata-rata 0.0869   ditandai asing 0.82
+  celana       galat rata-rata 0.0794   ditandai asing 0.97
+  sweter       galat rata-rata 0.0871   ditandai asing 0.86
+  gaun         galat rata-rata 0.0786   ditandai asing 0.92
+  mantel       galat rata-rata 0.0919   ditandai asing 0.95
+  sandal       galat rata-rata 0.0237   ditandai asing 0.14   (normal)
+  kemeja       galat rata-rata 0.0753   ditandai asing 0.77
+  sepatu kets  galat rata-rata 0.0118   ditandai asing 0.00   (normal)
+  tas          galat rata-rata 0.0761   ditandai asing 0.89
+  bot          galat rata-rata 0.0179   ditandai asing 0.02   (normal)

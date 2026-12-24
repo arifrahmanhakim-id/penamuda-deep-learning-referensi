@@ -1,0 +1,4 @@
+penghasilan kosong 0.257, di antara yang macet 0.450, yang lancar 0.154
+baris kosong dibuang  ROC-AUC 0.704 ± 0.010
+diisi median          ROC-AUC 0.705 ± 0.010
+median dan penanda    ROC-AUC 0.756 ± 0.023

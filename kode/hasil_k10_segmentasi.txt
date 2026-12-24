@@ -1,0 +1,4 @@
+bagian piksel benda 0.456
+ambang kecerahan 0,4     Dice 0.726
+tanpa jalan pintas       Dice 0.883 ± 0.013
+dengan jalan pintas      Dice 0.898 ± 0.003

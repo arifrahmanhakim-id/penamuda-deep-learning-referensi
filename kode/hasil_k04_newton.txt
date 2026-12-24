@@ -1,0 +1,5 @@
+matriks turunan kedua di titik awal [[26.0, 0.0], [0.0, 20.0]]
+dikalikan vektor (1; 2) [26.0, 40.0]  langsung [26.0, 40.0]
+langkah         1        2        4        6       20      100
+gradien   6.08346  1.84024  0.56705  0.34923  0.21038  0.20929
+Newton    1.55683  0.32906  0.20930  0.20929  0.20929  0.20929

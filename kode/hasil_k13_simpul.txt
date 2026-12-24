@@ -1,0 +1,5 @@
+susunan     tetangga sejenis   tetangga acak
+rapat        0.707 ± 0.064      0.707 ± 0.064
+GCN          0.915 ± 0.022      0.466 ± 0.030
+SAGE         0.900 ± 0.033      0.678 ± 0.089
+GAT          0.879 ± 0.040      0.372 ± 0.052

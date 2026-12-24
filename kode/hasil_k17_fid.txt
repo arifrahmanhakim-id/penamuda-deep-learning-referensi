@@ -1,0 +1,6 @@
+satu dimensi, rata-rata 0 dan 1, simpangan 1 dan 0,5   jarak 1.25
+data asli lain         jarak 0.000
+sedikit kabur          jarak 0.005
+hanya satu gugus       jarak 7.625
+empat gugus berseling  jarak 0.004
+satu awan lebar        jarak 0.001

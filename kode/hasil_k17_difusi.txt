@@ -1,0 +1,8 @@
+  sisa langkah  75   dekat gugus 0.089
+  sisa langkah  50   dekat gugus 0.107
+  sisa langkah  25   dekat gugus 0.191
+  sisa langkah  10   dekat gugus 0.508
+  sisa langkah   0   dekat gugus 0.887
+benih 0   dekat gugus 0.887   gugus terwakili 8
+benih 1   dekat gugus 0.879   gugus terwakili 8
+benih 2   dekat gugus 0.807   gugus terwakili 8

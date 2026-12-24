@@ -1,0 +1,5 @@
+jarak ke belakang         1        10        30        60
+RNN                    7e-01     2e-03     2e-08     1e-15
+GRU                    4e-01     4e-03     5e-07     1e-12
+LSTM                   2e-01     2e-03     2e-07     2e-13
+LSTM, lupa terbuka     2e-01     1e-01     1e-01     2e-01

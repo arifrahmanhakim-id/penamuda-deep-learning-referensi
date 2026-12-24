@@ -1,0 +1,2 @@
+data asli      dekat gugus 0.999   gugus terwakili 8
+titik acak     dekat gugus 0.192   gugus terwakili 8

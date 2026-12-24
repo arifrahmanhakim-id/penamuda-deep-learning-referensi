@@ -1,0 +1,3 @@
+citra berderau            galat 0.0525
+perataan 3 x 3            galat 0.0273
+autoencoder pembersih     galat 0.0196

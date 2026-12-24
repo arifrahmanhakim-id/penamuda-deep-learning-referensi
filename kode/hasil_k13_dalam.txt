@@ -1,0 +1,14 @@
+lapisan   akurasi GCN
+      1         0.868
+      2         0.921
+      4         0.890
+      8         0.253
+     12         0.256
+putaran perataan   simpangan antarsimpul
+               0         2.2267
+               1         1.0571
+               2         0.6949
+               4         0.3998
+               8         0.1810
+              16         0.0904
+              32         0.0834

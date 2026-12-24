@@ -1,0 +1,4 @@
+skor Adamic-Adar untuk dua teman bersama berderajat 2 dan 10: 1.877
+tetangga bersama  ROC-AUC 0.698 ± 0.054
+Adamic-Adar       ROC-AUC 0.731 ± 0.074
+GCN               ROC-AUC 0.752 ± 0.088

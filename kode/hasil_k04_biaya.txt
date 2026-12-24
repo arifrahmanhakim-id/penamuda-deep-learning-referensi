@@ -1,0 +1,5 @@
+parameter   maju saja   maju + mundur   beda hingga   selisih terbesar
+       89    0.093 ms        0.320 ms       15.4 ms           5e-09
+      353    0.091 ms        0.335 ms       61.8 ms           8e-09
+     1409    0.122 ms        0.484 ms      350.0 ms           1e-08
+     5633    0.272 ms        0.605 ms     3246.0 ms           1e-08

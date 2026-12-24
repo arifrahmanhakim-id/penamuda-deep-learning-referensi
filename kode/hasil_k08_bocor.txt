@@ -1,0 +1,2 @@
+ciri dipilih dari seluruh data      0.859 ± 0.021
+ciri dipilih di dalam setiap lipatan 0.503 ± 0.056

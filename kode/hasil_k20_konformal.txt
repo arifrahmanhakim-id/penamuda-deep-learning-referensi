@@ -1,0 +1,7 @@
+contoh sembilan nilai, sasaran 0,8: ambil nilai ke-8, yaitu 0.60
+akurasi satu jawaban 0.814
+sasaran   batas   memuat yang benar   rata-rata isi   berisi satu
+   0.80   0.620               0.804            0.97         0.893
+   0.90   0.761               0.894            1.26         0.740
+   0.95   0.865               0.951            1.65         0.513
+contoh foto kemeja -> himpunan ['sweter', 'mantel', 'kemeja']

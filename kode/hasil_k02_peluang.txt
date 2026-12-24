@@ -1,0 +1,8 @@
+taksiran rata-rata dan simpangan baku dari sebaran normal (5, 2)
+  n=10      5.169  1.482
+  n=100     5.103  1.983
+  n=1000    4.907  1.972
+  n=100000  5.000  2.000
+p [0.7 0.2 0.1]  entropi 0.8018
+q dekat  entropi silang 0.8286  KL(p,q) 0.0268  KL(q,p) 0.0291
+q jauh   entropi silang 3.4630  KL(p,q) 2.6612  KL(q,p) 1.2930

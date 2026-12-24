@@ -1,0 +1,12 @@
+IoU tebakan pertama dengan objek pertama: 0.9048
+skor 0.95  tumpang tindih terbesar 0.000  disimpan
+skor 0.80  tumpang tindih terbesar 0.429  disimpan
+skor 0.75  tumpang tindih terbesar 0.000  disimpan
+skor 0.60  tumpang tindih terbesar 0.000  disimpan
+skor 0.55  tumpang tindih terbesar 0.822  dibuang
+urutan   skor   cocok   presisi   recall
+     1   0.95   ya        1.000    0.500
+     2   0.80   tidak     0.500    0.500
+     3   0.75   ya        0.667    1.000
+     4   0.60   tidak     0.500    1.000
+presisi rata-rata 0.833

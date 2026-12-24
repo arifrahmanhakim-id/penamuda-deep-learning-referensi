@@ -1,0 +1,5 @@
+menebak citra rata-rata  galat 0.0860
+ukuran kode     PCA    autoencoder
+          2  0.0452         0.0320
+          8  0.0262         0.0197
+         32  0.0149         0.0157

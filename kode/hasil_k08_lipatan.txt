@@ -1,0 +1,2 @@
+satu pembagian  rata-rata 0.959   simpangan baku 0.036   rentang 0.867 sampai 1.000
+lima lipatan    rata-rata 0.963   simpangan baku 0.012   rentang 0.940 sampai 0.987

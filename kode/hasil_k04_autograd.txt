@@ -1,0 +1,7 @@
+panggilan 1: gradien tersimpan 6
+panggilan 2: gradien tersimpan 12
+panggilan 3: gradien tersimpan 18
+sesudah dikosongkan: 6
+terhubung ke graf  : True | sesudah detach: False
+di dalam no_grad   : False
+turunan ReLU di -1, 0, 2: [0.0, 0.0, 1.0]

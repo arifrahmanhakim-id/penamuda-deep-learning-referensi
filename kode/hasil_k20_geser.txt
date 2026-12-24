@@ -1,0 +1,5 @@
+contoh tiga kotak   PSI 0.2408
+keadaan                     PSI   nilai p KS   taksiran macet   sebenarnya
+bulan biasa               0.006       0.8181            0.218        0.216
+cicilan naik 10 persen    0.089       0.0000            0.225        0.225
+cicilan naik 50 persen    0.625       0.0000            0.244        0.273

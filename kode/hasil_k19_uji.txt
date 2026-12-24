@@ -1,0 +1,7 @@
+berhenti lama   berhenti baru   pelanggan per kelompok
+         0.10            0.05                      432
+         0.10            0.08                     3211
+         0.10            0.09                    13493
+bila perbedaannya nyata, ditemukan pada 0.804 bagian percobaan
+tidak ada perbedaan, dilihat sekali di akhir    keliru 0.052
+tidak ada perbedaan, dilihat sepuluh kali       keliru 0.195

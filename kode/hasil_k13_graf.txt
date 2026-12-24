@@ -1,0 +1,4 @@
+cincin 8 dan garis 8        rata-rata  selisih wakil graf 0.0000
+cincin 8 dan garis 8        jumlah     selisih wakil graf 3.5068
+cincin 8 dan dua cincin 4   rata-rata  selisih wakil graf 0.0000
+cincin 8 dan dua cincin 4   jumlah     selisih wakil graf 0.0000

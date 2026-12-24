@@ -1,0 +1,4 @@
+susunan        parameter   akurasi uji
+tumpukan          112298   0.837  0.834   rata-rata 0.835
+jalan pintas      112298   0.821  0.851   rata-rata 0.836
+terpisah           16010   0.839  0.839   rata-rata 0.839

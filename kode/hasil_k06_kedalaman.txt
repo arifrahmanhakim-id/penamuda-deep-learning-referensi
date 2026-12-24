@@ -1,0 +1,4 @@
+lapisan tersembunyi      2       10       20       40
+biasa               0.898    0.207    0.101    0.102
+norma               0.970    0.940    0.685    0.190
+norma + pintas      0.965    0.968    0.965    0.945

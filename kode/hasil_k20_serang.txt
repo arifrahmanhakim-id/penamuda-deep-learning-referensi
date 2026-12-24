@@ -1,0 +1,5 @@
+besar ubahan       0.00    0.02    0.05    0.10
+dilatih biasa     0.857   0.692   0.410   0.074
+   derau acak sebesar 0,05 0.858
+dilatih tahan     0.832   0.794   0.745   0.646
+   derau acak sebesar 0,05 0.832

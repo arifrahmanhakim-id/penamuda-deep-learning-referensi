@@ -1,0 +1,10 @@
+RNN dengan bobot masukan 1 dan bobot ingatan 0,5
+  langkah 1  x = 1  h = 0.7616
+  langkah 2  x = 0  h = 0.3634
+  langkah 3  x = 0  h = 0.1797
+  langkah 4  x = 0  h = 0.0896
+LSTM dengan gerbang yang bergantung pada masukan
+  langkah 1  x = 1  lupa = 0.9820  masuk = 0.9820  c = 0.9467  h = 0.6503
+  langkah 2  x = 0  lupa = 0.9820  masuk = 0.0180  c = 0.9297  h = 0.6434
+  langkah 3  x = 0  lupa = 0.9820  masuk = 0.0180  c = 0.9129  h = 0.6364
+  langkah 4  x = 0  lupa = 0.9820  masuk = 0.0180  c = 0.8965  h = 0.6294

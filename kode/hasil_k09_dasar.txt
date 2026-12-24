@@ -1,0 +1,20 @@
+tanpa bantalan (3, 3)
+     3    3    0
+     3    3    0
+     3    3    0
+bantalan 1 (5, 5)
+     0    2    2    0   -2
+     0    3    3    0   -3
+     0    3    3    0   -3
+     0    3    3    0   -3
+     0    2    2    0   -2
+bantalan 1, langkah 2 (3, 3)
+     0    2   -2
+     0    3   -3
+     0    2   -2
+maksimum 2 x 2 (2, 2)
+     4    2
+     2    8
+rata-rata 2 x 2 (dibulatkan) (2, 2)
+     2    1
+     1    6

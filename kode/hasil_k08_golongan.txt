@@ -1,0 +1,12 @@
+golongan      banyak  presisi  recall     F1   paling sering disangka
+kaus             302    0.801   0.811  0.806   kemeja (33)
+celana           308    0.961   0.961  0.961   gaun (10)
+sweter           310    0.838   0.652  0.733   kemeja (72)
+gaun             298    0.810   0.872  0.840   kemeja (15)
+mantel           324    0.787   0.583  0.670   kemeja (92)
+sandal           285    0.925   0.951  0.938   sepatu kets (12)
+kemeja           298    0.490   0.718  0.582   kaus (39)
+sepatu kets      293    0.921   0.877  0.899   bot (25)
+tas              297    0.971   0.909  0.939   kemeja (10)
+bot              285    0.909   0.947  0.928   sepatu kets (9)
+akurasi 0.825   F1 rata-rata golongan 0.830

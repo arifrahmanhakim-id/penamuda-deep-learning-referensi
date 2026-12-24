@@ -1,0 +1,5 @@
+derajat   galat latih   galat uji   koefisien terbesar
+      1         0.421       0.484                  1.9
+      3         0.134       0.156                 34.8
+      5         0.101       0.283                290.1
+      9         0.000     583.325           35072951.5

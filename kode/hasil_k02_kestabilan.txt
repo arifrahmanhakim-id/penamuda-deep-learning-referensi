@@ -1,0 +1,7 @@
+[1. 2. 3.]             langsung [0.09 0.24 0.67]  stabil [0.09 0.24 0.67]
+[1000. 1001. 1002.]    langsung [nan nan nan]  stabil [0.09 0.24 0.67]
+[-1000.  -999.  -998.] langsung [nan nan nan]  stabil [0.09 0.24 0.67]
+0.1 + 0.2 == 0.3 ? False
+float16  terbesar 6.55e+04  jarak relatif 9.77e-04
+float32  terbesar 3.40e+38  jarak relatif 1.19e-07
+float64  terbesar 1.80e+308  jarak relatif 2.22e-16

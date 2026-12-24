@@ -1,0 +1,12 @@
+layak jual pada data uji 0.335
+jaringan 2-8-1, benih 0
+  langkah    0   rugi 0.650   akurasi uji 0.665
+  langkah  100   rugi 0.433   akurasi uji 0.815
+  langkah  300   rugi 0.325   akurasi uji 0.915
+  langkah 1500   rugi 0.308   akurasi uji 0.920
+rata-rata lima benih
+  satu neuron  parameter    3   akurasi uji 0.645 ± 0.000
+  2-2-1        parameter    9   akurasi uji 0.703 ± 0.085
+  2-4-1        parameter   17   akurasi uji 0.844 ± 0.102
+  2-8-1        parameter   33   akurasi uji 0.892 ± 0.039
+  2-32-1       parameter  129   akurasi uji 0.909 ± 0.005

@@ -1,0 +1,13 @@
+ambang   TP  FP  FN  TN   akurasi  presisi  recall     F1
+   0.3    4   4   0   2     0.600    0.500   1.000  0.667
+   0.4    4   2   0   4     0.800    0.667   1.000  0.800
+   0.5    3   2   1   4     0.700    0.600   0.750  0.667
+   0.7    2   1   2   5     0.700    0.667   0.500  0.571
+   0.9    1   0   3   6     0.700    1.000   0.250  0.400
+pasangan yang urutannya benar 21 dari 24, AUC 0.8750
+ambang   biaya bila cacat lolos 50 dan pemeriksaan ulang 5
+   0.3      20
+   0.4      10
+   0.5      60
+   0.7     105
+   0.9     150

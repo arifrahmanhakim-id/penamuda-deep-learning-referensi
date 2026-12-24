@@ -1,0 +1,5 @@
+bagian       sebelum dilatih   sesudah dilatih
+masukan      0.555 ± 0.000     0.555 ± 0.000
+lapisan 1    0.683 ± 0.098     0.969 ± 0.016
+lapisan 2    0.664 ± 0.099     0.977 ± 0.002
+lapisan 3    0.585 ± 0.064     0.979 ± 0.001

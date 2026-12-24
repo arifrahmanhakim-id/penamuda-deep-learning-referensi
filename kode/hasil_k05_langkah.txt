@@ -1,0 +1,11 @@
+langkah   laju 0,01   laju 0,05   laju 0,13   laju 0,14
+      0      0.0000      0.0000      0.0000      0.0000
+      1      0.2700      1.3500      3.5100      3.7800
+      2      0.4995      1.6875      0.1755     -0.3780
+      5      1.0013      1.7982      3.1928      4.6989
+     10      1.4456      1.8000      0.7223     -2.8687
+     20      1.7302      1.8000      1.1547    -10.3095
+banyaknya langkah sampai f < 0,001 pada f = (w1^2 + k w2^2)/2
+  k =   10   tanpa momentum    30   momentum 0,9   62
+  k =  100   tanpa momentum   310   momentum 0,9   71
+  k = 1000   tanpa momentum  3106   momentum 0,9  289

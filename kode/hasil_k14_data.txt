@@ -1,0 +1,3 @@
+pinjaman 4000 baris, macet 0.224
+contoh    penghasilan 2.69  cicilan 1.43  lama 44 bulan  kota 25  usaha 4  macet 1
+pembelian 6081 baris, 300 pengguna, 120 produk, terisi 0.169

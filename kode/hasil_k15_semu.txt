@@ -1,0 +1,4 @@
+batas   dipakai   label semu benar   akurasi awal   akurasi akhir
+ 0.00     1.000              0.746          0.744           0.745
+ 0.80     0.769              0.838          0.744           0.748
+ 0.95     0.582              0.902          0.744           0.741

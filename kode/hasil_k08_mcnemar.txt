@@ -1,0 +1,9 @@
+contoh kecil 12 lawan 4     nilai p 0.0768
+contoh kecil 120 lawan 40   nilai p 0.0000000002
+logistik         akurasi 0.814
+hutan 30 pohon   akurasi 0.814
+hutan 200 pohon  akurasi 0.822
+A                B                hanya A  hanya B  nilai p
+hutan 200 pohon  hutan 30 pohon        93       67   0.0478
+hutan 30 pohon   logistik             168      170   0.9566
+hutan 200 pohon  logistik             162      138   0.1841

@@ -1,0 +1,2 @@
+tanpa pembanding   peluang terbaik 0.659   simpangan 0.376   terjebak 0.200
+dengan pembanding  peluang terbaik 0.854   simpangan 0.029   terjebak 0.000

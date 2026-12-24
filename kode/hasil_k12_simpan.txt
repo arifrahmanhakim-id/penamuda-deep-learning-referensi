@@ -1,0 +1,6 @@
+hasil sama dengan hitungan penuh: True
+panjang   tanpa simpanan   dengan simpanan   perbandingan
+     10              385                55              7
+    100          338,350             5,050             67
+   1000      333,833,500           500,500            667
+simpanan model 32 lapisan untuk 4.096 token: 2 GB

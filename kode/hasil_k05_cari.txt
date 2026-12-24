@@ -1,0 +1,8 @@
+petak tetap 3 x 3
+  laju 0.001    0.031   0.031   0.033
+  laju 0.03     0.661   0.661   0.592
+  laju 1.0      0.964   0.961   0.233
+  terbaik laju 1.0, luruh 0.0, validasi 0.964, uji 0.947
+sembilan pilihan acak, diulang delapan kali
+  laju terbaik   0.68 0.54 0.49 0.44 0.75 0.45 0.54 0.36
+  validasi 0.958 ± 0.011   uji 0.946

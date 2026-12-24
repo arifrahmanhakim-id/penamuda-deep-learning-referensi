@@ -1,0 +1,11 @@
+akurasi uji setelah 8 putaran, rata-rata tiga benih
+laju belajar       0.0001    0.001     0.01      0.1      1.0
+SGD                 0.118    0.127    0.398    0.907    0.951
+SGD + momentum      0.125    0.377    0.896    0.964    0.531
+RMSProp             0.638    0.931    0.959    0.859    0.366
+Adam                0.423    0.899    0.969    0.964    0.131
+ukuran kelompok, SGD + momentum, laju 0,05
+     8   langkah per putaran  158   akurasi 0.957
+    32   langkah per putaran   40   akurasi 0.964
+   128   langkah per putaran   10   akurasi 0.936
+   512   langkah per putaran    3   akurasi 0.768

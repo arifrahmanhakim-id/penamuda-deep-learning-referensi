@@ -1,0 +1,3 @@
+tetap                rugi 100 langkah terakhir 0.222   goyangan 0.0412
+bertahap             rugi 100 langkah terakhir 0.142   goyangan 0.0003
+kosinus + pemanasan  rugi 100 langkah terakhir 0.139   goyangan 0.0002

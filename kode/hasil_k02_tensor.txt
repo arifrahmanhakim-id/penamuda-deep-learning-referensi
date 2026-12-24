@@ -1,0 +1,5 @@
+bentuk         (2, 3, 4) unsur 24
+rata per citra [5.5, 17.5]
+disiarkan      (2, 3, 4)
+X W^T + b      [[2.5, 0.0], [8.5, 6.0]]
+langkah        (12, 4, 1) -> (12, 1, 4)

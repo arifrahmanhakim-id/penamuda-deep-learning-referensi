@@ -1,0 +1,9 @@
+selisih             0.5      1.0      3.0     10.0
+kuadrat            0.25     1.00     9.00   100.00
+mutlak             0.50     1.00     3.00    10.00
+Huber             0.125    0.500    2.500    9.500
+peluang benar      0.99     0.90     0.50     0.10     0.01
+entropi silang   0.0101   0.1054   0.6931   2.3026   4.6052
+penduga terbaik menurut kuadrat : 8.80
+penduga terbaik menurut mutlak  : 4.00
+penduga terbaik menurut Huber   : 4.00

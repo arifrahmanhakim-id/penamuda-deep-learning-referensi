@@ -1,0 +1,6 @@
+yang dibandingkan      bilangan per foto   ketepatan 10 teratas
+piksel asli                          784                  0.769
+kode PCA                               4                  0.625
+kode autoencoder                       4                  0.679
+kode PCA                              16                  0.745
+kode autoencoder                      16                  0.768

@@ -1,0 +1,4 @@
+rata-rata 0.0  simpangan 1.0   rumus 0.0000   dari contoh 0.0000
+rata-rata 1.0  simpangan 1.0   rumus 0.5000   dari contoh 0.4995
+rata-rata 1.0  simpangan 0.5   rumus 0.8181   dari contoh 0.8179
+rata-rata 0.0  simpangan 0.1   rumus 1.8076   dari contoh 1.8080

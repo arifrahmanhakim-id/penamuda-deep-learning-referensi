@@ -1,0 +1,7 @@
+peringkat  ragam terjelaskan  galat relatif  bilangan tersimpan
+        1              0.149          0.923                1.6%
+        2              0.285          0.846                3.2%
+        5              0.545          0.675                8.1%
+       10              0.738          0.512               16.2%
+       20              0.894          0.325               32.4%
+       40              0.988          0.109               64.7%

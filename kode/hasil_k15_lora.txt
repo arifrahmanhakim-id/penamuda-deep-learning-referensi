@@ -1,0 +1,3 @@
+kepala saja        dilatih     516 parameter   akurasi 0.782
+LoRA peringkat 4   dilatih    6212 parameter   akurasi 0.866
+semua bobot        dilatih  234372 parameter   akurasi 0.885

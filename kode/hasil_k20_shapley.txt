@@ -1,0 +1,8 @@
+tiga ciri   A, B, C = [40. 20.  0.]   jumlah 60.0
+pemohon    rata-rata model 0.215   taksiran untuk pemohon 0.942
+  penghasilan   nilai   1.25   sumbangan +0.109
+  cicilan       nilai   1.84   sumbangan +0.097
+  lama bekerja  nilai   5.00   sumbangan +0.133
+  kota          nilai  18.00   sumbangan +0.172
+  usaha         nilai   9.00   sumbangan +0.215
+  jumlah sumbangan +0.727

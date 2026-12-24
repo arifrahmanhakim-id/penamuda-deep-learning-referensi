@@ -1,0 +1,9 @@
+langkah    beta   alfa bar   bagian sinyal   bagian derau
+      1  0.0010     0.9990          0.9995         0.0316
+      2  0.0025     0.9965          0.9982         0.0592
+     10  0.0145     0.9248          0.9617         0.2741
+     25  0.0371     0.6171          0.7856         0.6187
+     50  0.0747     0.1432          0.3785         0.9256
+    100  0.1500     0.0003          0.0187         0.9998
+25 langkah satu per satu   rata-rata 1.572   simpangan 0.619
+rumus langsung             rata-rata 1.571   simpangan 0.619

@@ -1,0 +1,12 @@
+sebelum, suhu 1.00, akurasi 0.820, rugi 0.749
+  0.2 sampai 0.4   banyak   15   keyakinan 0.335   akurasi 0.267
+  0.4 sampai 0.6   banyak  116   keyakinan 0.525   akurasi 0.440
+  0.6 sampai 0.8   banyak  191   keyakinan 0.707   akurasi 0.503
+  0.8 sampai 1.0   banyak 1678   keyakinan 0.979   akurasi 0.887
+  ECE 0.102
+sesudah, suhu 2.20, akurasi 0.820, rugi 0.535
+  0.2 sampai 0.4   banyak   83   keyakinan 0.334   akurasi 0.470
+  0.4 sampai 0.6   banyak  276   keyakinan 0.508   akurasi 0.493
+  0.6 sampai 0.8   banyak  365   keyakinan 0.708   akurasi 0.718
+  0.8 sampai 1.0   banyak 1276   keyakinan 0.948   akurasi 0.942
+  ECE 0.013

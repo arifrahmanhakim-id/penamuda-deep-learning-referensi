@@ -1,0 +1,7 @@
+aktivasi    bobot   lapisan 1   lapisan 5  lapisan 20  lapisan 50
+tanh       0.0100     1.6e-01     1.0e-04     1.1e-16     1.5e-40
+tanh       0.0625     6.3e-01     3.2e-01     1.6e-01     9.6e-02
+tanh       0.2000     8.7e-01     8.5e-01     8.5e-01     8.5e-01
+ReLU       0.0625     5.8e-01     1.5e-01     1.2e-03     2.6e-08
+ReLU       0.0884     8.3e-01     8.0e-01     9.1e-01     4.0e-01
+ReLU       0.1000     9.4e-01     1.7e+00     8.3e+00     3.4e+02

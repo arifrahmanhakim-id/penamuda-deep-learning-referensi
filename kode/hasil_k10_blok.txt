@@ -1,0 +1,6 @@
+blok           parameter    perkalian   keluaran
+satu 5 x 5        102464     20070400   (64, 14, 14)
+dua 3 x 3          73856     14450688   (64, 14, 14)
+leher botol         4448       852992   (64, 14, 14)
+satu 3 x 3         36928      7225344   (64, 14, 14)
+terpisah            4800       915712   (64, 14, 14)

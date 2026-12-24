@@ -1,0 +1,7 @@
+bagian yang berhenti 0.095
+cara                              ROC-AUC   dihubungi   untung
+tidak melakukan apa pun                 -           0        0
+menghubungi semua                       -        4000   -57260
+aturan: ada keluhan dan turun       0.736         773    -1360
+regresi logistik                    0.836         313     3700
+jaringan saraf                      0.837         350     4340

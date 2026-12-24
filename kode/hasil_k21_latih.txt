@@ -1,0 +1,2 @@
+foto uji 1234   akurasi 0.901   suhu 1.1
+cacat yang ditemukan 0.876   barang baik yang lolos 0.926

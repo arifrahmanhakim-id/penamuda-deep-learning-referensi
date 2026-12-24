@@ -1,0 +1,9 @@
+untung dalam ribu rupiah dengan selang 95 persen
+  regresi logistik    3700   selang   2580 sampai   4860
+  jaringan saraf      4340   selang   3200 sampai   5520
+  selisih keduanya         selang      0 sampai   1280
+peluang tawaran berhasil   batas   dihubungi   untung regresi logistik
+                    0.15   0.667          54                       240
+                    0.20   0.500         130                      1200
+                    0.30   0.333         313                      3700
+                    0.40   0.250         458                      7080

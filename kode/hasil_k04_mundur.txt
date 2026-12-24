@@ -1,0 +1,6 @@
+peluang 0.2689   rugi 0.3133
+W1  sendiri [0.4841, 0.5379, -0.9682, -1.0758]  selisih 0e+00
+b1  sendiri [0.5379, -1.0758]  selisih 0e+00
+w2  sendiri [0.6992, 0.3496]  selisih 0e+00
+b2  sendiri [0.2689]  selisih 0e+00
+sesudah satu langkah: peluang 0.0592   rugi 0.0610
