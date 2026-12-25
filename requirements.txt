@@ -10,3 +10,4 @@ streamlit==1.40.1
 Pillow
 jupyterlab>=4.0
 ipykernel>=6.0
+pyarrow==17.0.0

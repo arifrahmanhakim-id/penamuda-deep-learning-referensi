@@ -1,6 +1,6 @@
 # Deep Learning
 
-Kode, notebook, dan data untuk buku referensi **Deep Learning, Dari Jaringan Saraf hingga Model Generatif** karya Arif Rahman Hakim dan Nur Ichsan Utama (Penamuda Media, Januari 2027).
+Kode, notebook, dan data untuk buku referensi **Deep Learning, Dari Jaringan Saraf Tiruan hingga Transformer dan Model Generatif** karya Arif Rahman Hakim dan Nur Ichsan Utama (Penamuda Media, Januari 2027).
 
 Semua keluaran program yang tercetak di dalam buku berasal dari kode di repositori ini. Seluruh percobaan berjalan di CPU, tanpa GPU.
 
